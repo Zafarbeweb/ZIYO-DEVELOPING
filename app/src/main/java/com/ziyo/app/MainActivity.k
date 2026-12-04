@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ZiyoScreen() {
     var newTask by remember { mutableStateOf("") }
